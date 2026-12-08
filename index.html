@@ -6,11 +6,11 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#fafaf8">
   <title>Kunal Tiwari | 3D Vision, World Models & Robotics</title>
-  <meta name="description" content="Kunal Tiwari is a senior at UT Austin studying Mathematics and Computer Science (Honors), researching 3D computer vision, world models, and robotics.">
+  <meta name="description" content="Kunal Tiwari is a senior at UT Austin studying Computer Science (Honors) and Mathematics, researching 3D computer vision, world models, and robotics.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Kunal Tiwari | 3D Vision, World Models & Robotics">
-  <meta property="og:description" content="Mathematics & Computer Science at UT Austin. Research in spatial memory, generative world models, and human-aware robotics.">
-  <meta property="og:image" content="https://wolfrescom.github.io/assets/social-preview.png">
+  <meta property="og:description" content="Computer Science & Mathematics at UT Austin. Research in spatial memory, generative world models, and human-aware robotics.">
+  <meta property="og:image" content="https://wolfrescom.github.io/assets/social-preview.png?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://wolfrescom.github.io/">
@@ -45,10 +45,10 @@
   <main id="main">
     <section class="hero container" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="small-rule"></span> Mathematics · Computer Science · UT Austin</p>
+        <p class="eyebrow"><span class="small-rule"></span> Computer Science · Mathematics · UT Austin</p>
         <h1 id="hero-title">Kunal Tiwari<span class="accent">.</span></h1>
         <p class="hero-statement">Learning to see, remember,<br>and interact with the world.</p>
-        <p class="bio">I’m a senior at <strong>The University of Texas at Austin</strong> studying Mathematics and Computer Science (Honors), graduating in May 2027.</p>
+        <p class="bio">I’m a senior at <strong>The University of Texas at Austin</strong> studying Computer Science (Honors) and Mathematics, graduating in May 2027.</p>
         <p class="bio">My research connects <strong>3D computer vision, generative world models, and robotics</strong>. I’m interested in spatial memory and visual representations that help intelligent agents understand and interact with the physical world.</p>
         <div class="hero-links">
           <a class="button button-primary" href="mailto:kunaltiwari2305@gmail.com">Get in touch</a>
@@ -82,27 +82,64 @@
           <span class="visual-label">A memory of the world</span>
         </div>
         <div class="research-copy">
-          <div class="entry-meta"><span class="tag">CS Honors Thesis</span><span>December 2026</span></div>
+          <div class="entry-meta"><span class="tag">CS Honors Thesis</span><span>Lead author</span></div>
           <h3>GausMem: Gaussian Scene Memory for Consistent Video World Models</h3>
           <p class="advisor">Advised by Prof. Guandao Yang · UT Austin</p>
-          <p>I investigate how explicit 3D memory can help video world models retain fine visual details and represent scenes consistently. This work uses Gaussian scene representations to connect stored geometry with video generation.</p>
+          <p>I built a video world model that conditions CogVideoX on views rendered from an explicit 3D Gaussian map, helping preserve geometry and appearance across viewpoints and room revisits. A post-decoding surface verification step restores fine details and material textures.</p>
+          <div class="research-results" aria-label="GausMem results"><div><strong>0.445 to 0.137</strong><span>Room-revisit perceptual error (LPIPS)</span></div><div><strong>0.358 to 0.260</strong><span>Sink-region LPIPS after surface verification</span></div></div>
+          <p class="metric-note">Lower LPIPS indicates better perceptual similarity.</p>
           <p class="research-detail">My broader work in the System Level Design Group includes distributed video preprocessing and multi-node training on TACC’s GH200 systems.</p>
-          <div class="topic-tags"><span>3D Gaussian splatting</span><span>Video generation</span><span>Spatial memory</span></div>
+          <div class="topic-tags"><span>3D Gaussian splatting</span><span>CogVideoX</span><span>Spatial memory</span></div>
         </div>
       </article>
 
-      <article class="research-secondary">
-        <div class="research-visual robotics-visual" aria-hidden="true">
-          <svg viewBox="0 0 240 180" fill="none"><path d="M20 135H220M20 105H220M20 75H220M50 45V155M95 45V155M140 45V155M185 45V155" stroke="currentColor" opacity=".12"/><path d="M36 137C77 134 82 70 122 85s49 51 84-24" stroke="currentColor" stroke-width="2" stroke-dasharray="5 6"/><circle cx="62" cy="119" r="20" fill="var(--surface)" stroke="currentColor" stroke-width="1.5"/><rect x="51" y="109" width="22" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="58" cy="116" r="1.5" fill="currentColor"/><circle cx="66" cy="116" r="1.5" fill="currentColor"/><path d="M62 109v-6" stroke="currentColor" stroke-width="1.5"/><circle cx="158" cy="49" r="7" stroke="currentColor" stroke-width="1.5"/><path d="m158 59-5 22 12 14m-12-14-9 18m11-30-12 9m13-8 12 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M132 48a27 27 0 0 1 48-12m-51 4a36 36 0 0 1 57-12" stroke="currentColor" opacity=".25"/></svg>
-          <span class="visual-label">Anticipate. Navigate. Collaborate.</span>
+      <article class="research-secondary research-separated">
+        <div class="research-visual sightbank-visual" aria-hidden="true">
+          <span class="pipeline-label">RGB-D observations</span><span class="pipeline-connector"></span><span class="pipeline-label pipeline-memory">3D scene memory</span><span class="pipeline-connector"></span><span class="pipeline-label">Relational object queries</span>
+          <span class="pipeline-caption">Conceptual pipeline</span>
         </div>
         <div class="research-copy">
-          <div class="entry-meta"><span class="tag tag-blue">Living with Robots Lab</span><span>January 2024–present</span></div>
-          <h3>Human motion forecasting & robot navigation</h3>
+          <div class="entry-meta"><span class="tag tag-blue">3D Deep Learning</span><span>Researcher · Course project</span></div>
+          <h3>SightBank: Searchable 3D Spatial Memory for Relational Object Queries</h3>
+          <p class="advisor">Prof. Qixing Huang’s 3D Deep Learning course · UT Austin</p>
+          <p>I built a searchable spatial memory system that resolves relational object queries from competing, partial RGB-D observations of real-world 3D scenes.</p>
+          <div class="research-results" aria-label="SightBank results"><div><strong>247 of 881</strong><span>FARM-Scenes queries answered with its own map, versus 97 for the baseline</span></div><div><strong>40 ms</strong><span>Median query latency</span></div></div>
+          <p class="research-detail">Using FARM’s tracks, SightBank answered 292 of the 881 queries.</p>
+          <div class="topic-tags"><span>RGB-D</span><span>3D spatial memory</span><span>Object search</span></div>
+        </div>
+      </article>
+
+      <article class="research-secondary research-separated">
+        <figure class="paper-figure prediction-figure">
+          <a href="assets/research/intrprtr-prediction.webp" target="_blank" rel="noopener" aria-label="Open full-size INTrPrTr prediction figure in a new tab"><img src="assets/research/intrprtr-prediction.webp" width="980" height="855" loading="lazy" alt="INTrPrTr manuscript visualization comparing predicted and ground-truth human poses at half-second intervals, with the corresponding pelvis trajectories below."></a>
+          <figcaption>Pose and trajectory prediction, from the INTrPrTr manuscript. <a href="assets/research/intrprtr-prediction.webp" target="_blank" rel="noopener">View full figure<span class="sr-only"> in a new tab</span></a></figcaption>
+        </figure>
+        <div class="research-copy">
+          <div class="entry-meta"><span class="tag tag-blue">Submitted to ICRA 2027</span><span>First author</span></div>
+          <h3>INTrPrTr: Transformer-Based 3D Human Pose and Trajectory Prediction</h3>
           <p class="advisor">Advised by Prof. Justin Hart · UT Austin</p>
-          <p>As a project lead, I study how robots can anticipate human motion and navigate shared spaces. I built INTrPrTr, a non-autoregressive transformer that forecasts two seconds of 3D human motion, and integrated forecasting with a ROS 2 navigation planner.</p>
-          <p class="research-detail">I also helped build a markerless motion dataset and designed live hallway trials with campus volunteers, working across computer science and engineering teams.</p>
-          <div class="topic-tags"><span>Motion forecasting</span><span>ROS 2</span><span>Human-robot interaction</span></div>
+          <p class="authors"><strong>Kunal Tiwari</strong>, Praneel Seth, Akshay Gaitonde, Mukund Raman, Arsh Gupta, and Justin Hart</p>
+          <p>I designed a non-autoregressive transformer that predicts two seconds of full-body 3D motion in one decoder pass. Joint-level self-attention models relationships across the body, while recurrent refinement corrects the pelvis trajectory.</p>
+          <div class="research-results" aria-label="INTrPrTr results"><div><strong>7.2% / 27.2%</strong><span>Lower 2-second global joint-position error than UPTor / STPOTR on the same test set</span></div><div><strong>4.26 ms</strong><span>Mean batch-one inference on an RTX 4090</span></div></div>
+          <p class="research-detail">For live deployment, I measured Azure Kinect tracking noise across distances and injected that noise distribution into 50% of the training data to improve robustness.</p>
+          <div class="topic-tags"><span>Transformers</span><span>3D human motion</span><span>PyTorch</span></div>
+        </div>
+      </article>
+
+      <article class="research-secondary research-separated">
+        <figure class="paper-figure hallway-figure">
+          <a href="assets/research/mopred-hallway.webp" target="_blank" rel="noopener" aria-label="Open full-size MoPred hallway study photograph in a new tab"><img src="assets/research/mopred-hallway.webp" width="962" height="1471" loading="lazy" alt="Mobile robot with its sensing equipment at one end of a university hallway, facing the participant at the opposite end before a passing trial."></a>
+          <figcaption>The robot and hallway study environment, from the MoPred manuscript. <a href="assets/research/mopred-hallway.webp" target="_blank" rel="noopener">View full photo<span class="sr-only"> in a new tab</span></a></figcaption>
+        </figure>
+        <div class="research-copy">
+          <div class="entry-meta"><span class="tag tag-blue">Submitted to HRI 2027</span><span>Co-first author</span></div>
+          <h3>MoPred: Integrating Motion Prediction with Motion Planning for Social Navigation</h3>
+          <p class="advisor">Advised by Prof. Justin Hart · UT Austin</p>
+          <p class="authors">Alexandr Slanin*, Praneel Seth*, <strong>Kunal Tiwari*</strong>, Akshay Gaitonde*, Arsh Gupta, Ayushi Priyadarshani, Van Le, and Justin Hart <span class="equal-contribution">* Equal contribution</span></p>
+          <p>I co-led a C++ ROS 2 temporal A* planner that incorporates predicted human trajectories, allowing a mobile robot to plan around where people are going. The system combines real-time 3D motion forecasting with prediction-aware navigation.</p>
+          <div class="research-results" aria-label="MoPred study"><div><strong>36 participants</strong><span>Physical-robot hallway-passing study</span></div><div><strong>30 Hz</strong><span>Real-time planning and deployment</span></div></div>
+          <p class="research-detail">Participants reported more favorable ratings on measures of perceived safety, responsiveness, and path understandability than with the control planner.</p>
+          <div class="topic-tags"><span>C++</span><span>ROS 2</span><span>Temporal A*</span><span>Human-robot interaction</span></div>
         </div>
       </article>
     </section>
@@ -113,7 +150,7 @@
         <div class="experience-list">
           <article class="experience-entry">
             <div class="company-icon" aria-hidden="true">A</div>
-            <div><h3>Apple</h3><p class="role">Machine Learning Engineer Intern</p><p class="team">IS&T · AI & Data Platforms</p><p>Built distributed orchestration for multi-agent data workflows and worked on knowledge-grounded document generation and enterprise data ingestion.</p></div>
+            <div><h3>Apple</h3><p class="role">Software / ML Engineering Intern</p><p class="team">IS&T · AI & Data Platforms</p><p>Helped architect a five-agent workflow that queries Snowflake and generates analytics dashboards. Built a concurrent 13-metric validation pipeline to identify silent LLM failures in technical specifications, achieving 96%–100% extraction accuracy.</p><p class="experience-detail">I also pitched, built, and evaluated a knowledge-graph-based continual learning prototype that uses ongoing user feedback, then shipped it to internal users for live testing.</p></div>
             <p class="entry-date">May–August 2026</p>
           </article>
           <article class="experience-entry">
@@ -138,10 +175,16 @@
     <section class="section container education-section" id="education" aria-labelledby="education-title">
       <div class="education-heading"><p class="eyebrow">A foundation in theory & practice</p><h2 id="education-title">Education</h2></div>
       <div class="education-content">
-        <div class="education-top"><div><h3>The University of Texas at Austin</h3><p class="degree">B.S. Computer Science (Honors) & B.S. Mathematics</p><p class="muted">Minor in Business · August 2023–May 2027 (expected)</p></div><div class="gpa"><strong>3.83<span>/ 4.00</span></strong><span>Overall GPA</span></div></div>
+        <div class="education-top"><div><h3>The University of Texas at Austin</h3><p class="degree">B.S. Computer Science (Honors) & B.S. Mathematics</p><p class="muted">Minor in Business · August 2023–May 2027 (expected)</p></div><div class="gpa"><strong>3.9<span>/ 4.00</span></strong><span>Overall GPA</span></div></div>
         <div class="coursework"><h4>Selected coursework</h4><p>3D Deep Learning · Computer Vision · Generative Visual Computing · Computer Graphics · Automated Planning for Robots · Autonomous Intelligent Robotics · Algorithms & Complexity · Compilers · Cloud Computing · Probability</p></div>
+        <div class="skills-summary"><h4>Tools I work with</h4><p>Python · C++ · CUDA · SQL · PyTorch · OpenCV · NumPy · ROS 2 · Distributed systems · Snowflake</p></div>
         <div class="education-extras"><div><h4>Honors</h4><p>USACO Gold Division · AIME Qualifier · 3rd place, eBay ML Challenge</p></div><div><h4>Community</h4><p>At STEMpals in Frisco, I helped run a tutoring service making math and science accessible to younger students.</p></div></div>
       </div>
+    </section>
+
+    <section class="section container beyond-section" aria-labelledby="beyond-title">
+      <div class="section-heading"><div><p class="eyebrow">Off the research clock</p><h2 id="beyond-title">Beyond research</h2></div></div>
+      <div class="beyond-grid"><div><h3>On the court</h3><p>I compete with UT Austin’s Men’s Club Volleyball Team in regional and national tournaments.</p></div><div><h3>On the team</h3><p>I play on Longhorn Gaming’s collegiate Valorant roster, where quick decisions and clear team communication matter.</p></div><div><h3>Around campus</h3><p>I’m involved in Friends of Computer Science and the Texas Robotics community, and have presented at the Undergraduate Research Forum.</p></div></div>
     </section>
 
     <section class="contact-section" aria-labelledby="contact-title">
